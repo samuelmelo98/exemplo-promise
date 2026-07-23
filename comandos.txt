@@ -1,0 +1,20 @@
+# instalar o typeScript
+
+node -v #versão node
+
+npm init -y
+
+npm install typescript --save-dev
+
+npm install -D typescript
+
+
+#Compilar
+
+npx tsc
+
+# Executar server
+
+npx htt-server
+
+npx serve
